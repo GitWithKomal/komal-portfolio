@@ -1,41 +1,105 @@
+
 import { ArrowUpRight } from "lucide-react";
 
 const projects = [
   {
     number: "01",
-    title: "QuickServe",
-    category: "DevOps Engineering & AWS EC2 Deployment",
+    title: "CloudShip",
+    category: "Secure AWS ECS Fargate Deployment",
     description:
-      "A hands-on DevOps engineering project demonstrating automated application delivery and cloud deployment. GitHub Actions builds and publishes versioned Docker images to GitHub Container Registry, then uses GitHub OIDC, AWS IAM and Systems Manager to deploy the application remotely to EC2. The AWS deployment was successfully tested, with application access verified through the EC2 endpoint.",
+      "A containerized FastAPI application deployed to AWS ECS Fargate using Terraform and GitHub Actions. Implements OIDC-based AWS authentication, automated Pytest validation, Docker image publishing to Amazon ECR, ECS service updates and CloudWatch logging. The deployment was successfully verified, and AWS resources were subsequently destroyed to avoid ongoing charges.",
     links: [
       {
         label: "Source Code",
-        href: "https://github.com/GitWithKomal/QuickServe",
-        external: true,
-      },
-      {
-        label: "Live Application",
-        href: "https://gitwithkomal.github.io/QuickServe/",
+        href: "https://github.com/GitWithKomal/CloudShip",
         external: true,
       },
       {
         label: "CI/CD Workflows",
-        href: "https://github.com/GitWithKomal/QuickServe/actions",
+        href: "https://github.com/GitWithKomal/CloudShip/actions",
         external: true,
       },
       {
-        label: "AWS Deployment Proof",
-        href: "https://github.com/GitWithKomal/QuickServe/actions/runs/42997207347",
+        label: "Terraform Configuration",
+        href: "https://github.com/GitWithKomal/CloudShip/tree/main/terraform",
+        external: true,
+      },
+      {
+        label: "Deployment Evidence",
+        href: "https://github.com/GitWithKomal/CloudShip/tree/main/docs/screenshots",
         external: true,
       },
     ],
   },
   {
     number: "02",
+    title: "OpsPulse",
+    category: "Kubernetes GitOps & Observability",
+    description:
+      "A GitOps-based application delivery project deploying a FastAPI service to a local Kubernetes cluster using Helm and Argo CD. GitHub Actions automates testing, Docker image builds, Trivy vulnerability scanning and GHCR publishing, while Prometheus and Grafana provide application monitoring.",
+    links: [
+      {
+        label: "Source Code",
+        href: "https://github.com/GitWithKomal/OpsPulse",
+        external: true,
+      },
+      {
+        label: "CI/CD Workflows",
+        href: "https://github.com/GitWithKomal/OpsPulse/actions",
+        external: true,
+      },
+      {
+        label: "Helm Configuration",
+        href: "https://github.com/GitWithKomal/OpsPulse/tree/main/helm/opspulse",
+        external: true,
+      },
+      {
+        label: "Argo CD Configuration",
+        href: "https://github.com/GitWithKomal/OpsPulse/tree/main/argocd",
+        external: true,
+      },
+      {
+        label: "Implementation Evidence",
+        href: "https://github.com/GitWithKomal/OpsPulse/tree/main/screenshots",
+        external: true,
+      },
+    ],
+  },
+  {
+    number: "03",
+    title: "Jenkins CI/CD Pipeline",
+    category: "DevSecOps Automation & Container Deployment",
+    description:
+      "A Jenkins-driven CI/CD pipeline for a Node.js application with automated validation, Docker image creation, Trivy vulnerability scanning and GHCR publishing. Includes manual deployment approval, container health verification and rollback handling. GitHub Actions validation and SonarQube Cloud code analysis are configured as separate workflows.",
+    links: [
+      {
+        label: "Source Code",
+        href: "https://github.com/GitWithKomal/jenkins-ci-cd-pipeline",
+        external: true,
+      },
+      {
+        label: "Jenkinsfile",
+        href: "https://github.com/GitWithKomal/jenkins-ci-cd-pipeline/blob/main/Jenkinsfile",
+        external: true,
+      },
+      {
+        label: "GitHub Actions",
+        href: "https://github.com/GitWithKomal/jenkins-ci-cd-pipeline/actions",
+        external: true,
+      },
+      {
+        label: "Dockerfile",
+        href: "https://github.com/GitWithKomal/jenkins-ci-cd-pipeline/blob/main/Dockerfile",
+        external: true,
+      },
+    ],
+  },
+  {
+    number: "04",
     title: "BuildOrbit",
     category: "Cloud-Native DevOps Capstone | AWS EKS",
     description:
-      "A cloud-native, multi-tier application deployment project demonstrating infrastructure provisioning and Kubernetes-based application delivery on Amazon EKS. The project brings together a React frontend, Node.js and Express backend, and MongoDB database, with Docker, Amazon ECR, Terraform, GitHub Actions and Helm. The EKS deployment was completed historically, and a live GitHub Pages dashboard presents the architecture and deployment evidence.",
+      "A cloud-native, multi-tier application deployment project comprising a React frontend, Node.js and Express backend, and MongoDB database. Demonstrates Terraform-based AWS infrastructure provisioning, Docker containerization, Amazon ECR, Kubernetes orchestration on EKS, Helm and monitoring with Prometheus and Grafana. A GitHub Pages dashboard presents the architecture and deployment evidence.",
     links: [
       {
         label: "Live Dashboard",
@@ -65,7 +129,41 @@ const projects = [
     ],
   },
   {
-    number: "03",
+    number: "05",
+    title: "QuickServe",
+    category: "DevOps Engineering & AWS EC2 Deployment",
+    description:
+      "A hands-on DevOps engineering project demonstrating automated application delivery and cloud deployment. GitHub Actions builds and publishes versioned Docker images to GitHub Container Registry, then uses GitHub OIDC, AWS IAM and Systems Manager to deploy the application remotely to EC2. The AWS deployment was successfully tested, with application access verified through the EC2 endpoint. Separate repository labs cover Kubernetes, Helm, Ansible and monitoring.",
+    links: [
+      {
+        label: "Source Code",
+        href: "https://github.com/GitWithKomal/QuickServe",
+        external: true,
+      },
+      {
+        label: "Live Application",
+        href: "https://gitwithkomal.github.io/QuickServe/",
+        external: true,
+      },
+      {
+        label: "CI/CD Workflows",
+        href: "https://github.com/GitWithKomal/QuickServe/actions",
+        external: true,
+      },
+      {
+        label: "AWS Deployment Proof",
+        href: "https://github.com/GitWithKomal/QuickServe/actions/runs/42997207347",
+        external: true,
+      },
+      {
+        label: "Kubernetes Configuration",
+        href: "https://github.com/GitWithKomal/QuickServe/tree/main/k8s",
+        external: true,
+      },
+    ],
+  },
+  {
+    number: "06",
     title: "DEVRP V2",
     category: "Dynamic Emergency Vehicle Routing",
     description:
@@ -78,7 +176,7 @@ const projects = [
     ],
   },
   {
-    number: "04",
+    number: "07",
     title: "DockMind AI",
     category: "AI-Powered Document Intelligence",
     description:
@@ -91,7 +189,7 @@ const projects = [
     ],
   },
   {
-    number: "05",
+    number: "08",
     title: "Veyra",
     category: "Cloud-Native Roadside Assistance",
     description:
@@ -104,7 +202,7 @@ const projects = [
     ],
   },
   {
-    number: "06",
+    number: "09",
     title: "FinHabit",
     category: "Personal Finance Management",
     description:
@@ -136,7 +234,8 @@ function Projects() {
 
           <p className="mt-5 text-base leading-7 text-[var(--text-secondary)]">
             A selection of systems I've built across DevOps engineering, cloud
-            infrastructure, full-stack development and AI-enabled applications.
+            infrastructure, CI/CD automation, full-stack development and
+            AI-enabled applications.
           </p>
         </div>
 
