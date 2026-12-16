@@ -166,9 +166,32 @@ June 2026 – September 2026
 
 ## Certifications & Learning
 
-- Cloud Train — Certified DevOps Associate
-- IBM — Introduction to DevOps (Coursera)
-- Udemy — Full Stack Web Development with MERN Stack & GenAI (2026)
+- **AWS Training & Certification — Getting Started with DevOps on AWS**
+  - Course completion certificate — December 16, 2026.
+  - [View Certificate](public/certificates/aws-getting-started-with-devops.pdf)
+
+- **Cloud Train — Certified DevOps Associate**
+  - Training covering Linux, AWS, Git, Jenkins, Ansible, Docker and Kubernetes.
+  - [View Certificate](public/certificates/cloud-train-devops-associate.pdf)
+
+- **AWS Educate — Introduction to Cloud 101**
+  - AWS Educate training badge.
+  - [View Badge](https://www.credly.com/badges/e64ee178-f581-4df3-9bd9-f4477c7273cc/public_url)
+
+- **IBM — Introduction to Cloud Computing (Coursera)**
+  - Course completion certificate — December 15, 2026.
+  - [Coursera Certificate](public/certificates/ibm-introduction-to-cloud-computing.pdf)
+  - [Credly Badge PDF](public/certificates/ibm-cloud-computing-credly-badge.pdf)
+  - [Verify on Coursera](https://coursera.org/verify/XEW3KX6QBSO3)
+  - [Verify on Credly](https://www.credly.com/badges/a70cdf20-f6d4-408b-8a64-6e8135bf00ec/public_url)
+
+- **IBM — Introduction to DevOps (Coursera)**
+  - Course completion certificate — November 2, 2026.
+  - [View Certificate](public/certificates/ibm-introduction-to-devops.pdf)
+  - [Verify Credential](https://coursera.org/verify/06XQULOFDG83)
+
+- **Udemy — Full Stack Web Development with MERN Stack & GenAI (2026)**
+  - [View Certificate](public/certificates/udemy_certificate.pdf)
 
 ## Research & Publication
 
