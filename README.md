@@ -1,8 +1,8 @@
-# Komal Nimje | Software Engineer & DevOps
+# Komal Nimje | DevOps & Cloud Engineer
 
-Software Engineer focused on **DevOps, cloud-native engineering, CI/CD automation, and full-stack development**, with an interest in building AI-enabled applications.
+DevOps and Cloud Engineering professional focused on **AWS cloud infrastructure, CI/CD automation, containerization, Kubernetes, and infrastructure as code**, with a background in full-stack software development and AI-enabled applications.
 
-This repository contains my personal portfolio, showcasing selected software projects, hands-on DevOps implementations, cloud infrastructure practice, technical experience, and published research.
+This repository contains my personal portfolio, showcasing hands-on DevOps implementations, cloud infrastructure projects, automated deployment workflows, software applications, technical experience, certifications, and published research.
 
 ## Live Portfolio
 
@@ -10,19 +10,20 @@ This repository contains my personal portfolio, showcasing selected software pro
 
 ## About Me
 
-I enjoy building software applications and exploring the engineering practices behind deploying, automating, and maintaining them.
+I'm an MCA graduate focused on DevOps Engineering, Cloud Infrastructure, and Automation, with a background in full-stack software development.
 
-My work combines software development with practical experience in containerization, CI/CD pipelines, cloud services, infrastructure automation, and application deployment.
+My project experience includes building CI/CD pipelines, provisioning cloud infrastructure, deploying containerized applications, automating configurations, and implementing monitoring workflows.
 
 My areas of focus include:
 
-- Software Engineering
+- AWS Cloud Infrastructure
 - DevOps and CI/CD Automation
-- Cloud Infrastructure and Deployment
-- Containerization and Kubernetes
+- Linux Administration and Troubleshooting
+- Docker and Kubernetes
+- Infrastructure as Code
 - Configuration Management
-- Full-Stack Web Development
-- AI and Generative AI Applications
+- Monitoring and Observability
+- Full-Stack and AI-Enabled Application Development
 
 ## Featured Projects
 
@@ -31,6 +32,7 @@ My areas of focus include:
 A containerized web application used to demonstrate DevOps workflows, automated image delivery, and AWS-based deployment.
 
 **Key implementation highlights:**
+
 - Automated CI/CD workflows using GitHub Actions.
 - Docker image build and publishing to GitHub Container Registry (GHCR).
 - GitHub Actions authentication with AWS using OpenID Connect (OIDC).
@@ -47,6 +49,7 @@ A containerized web application used to demonstrate DevOps workflows, automated 
 A web-based emergency vehicle routing application designed to support dynamic route planning using mapping services and backend routing logic.
 
 **Key features:**
+
 - Map-based route visualization.
 - Integration with mapping and geospatial APIs.
 - Backend routing logic using Flask.
@@ -61,6 +64,7 @@ A web-based emergency vehicle routing application designed to support dynamic ro
 An AI-powered document intelligence application that uses Retrieval-Augmented Generation (RAG) to answer questions based on uploaded PDF documents.
 
 **Key features:**
+
 - Document-based question answering.
 - Retrieval-Augmented Generation workflow.
 - Embeddings and vector search.
@@ -75,6 +79,7 @@ An AI-powered document intelligence application that uses Retrieval-Augmented Ge
 A roadside assistance and mechanic-booking platform with location-aware mechanic discovery and role-based application workflows.
 
 **Key features:**
+
 - Location-based mechanic discovery.
 - Role-based user workflows.
 - Real-time service notifications.
@@ -89,6 +94,7 @@ A roadside assistance and mechanic-booking platform with location-aware mechanic
 A full-stack application combining personal finance tracking with habit management and administrative analytics.
 
 **Key features:**
+
 - Authentication and user workflows.
 - Financial tracking.
 - Habit management.
@@ -102,20 +108,21 @@ A full-stack application combining personal finance tracking with habit manageme
 
 My hands-on learning and project work covers the following areas:
 
-| Area | Tools & Technologies |
-|---|---|
-| Version Control | Git, GitHub |
-| CI/CD | GitHub Actions, Jenkins |
-| Containerization | Docker, Docker Compose |
-| Container Registry | GitHub Container Registry (GHCR) |
-| Orchestration | Kubernetes, Minikube, Helm |
-| Cloud Platforms | AWS, Google Cloud Platform (GCP) |
-| Configuration Management | Ansible |
-| Infrastructure as Code | Terraform fundamentals and AWS EC2 configuration practice |
-| Monitoring & Observability | Prometheus, Grafana, Alertmanager, Nagios |
-| Linux & Web Infrastructure | Linux, Ubuntu, NGINX, Apache |
+| Area                       | Tools & Technologies                                      |
+| -------------------------- | --------------------------------------------------------- |
+| Version Control            | Git, GitHub                                               |
+| CI/CD                      | GitHub Actions, Jenkins                                   |
+| Containerization           | Docker, Docker Compose                                    |
+| Container Registry         | GitHub Container Registry (GHCR)                          |
+| Orchestration              | Kubernetes, Minikube, Helm                                |
+| Cloud Platforms            | AWS, Google Cloud Platform (GCP)                          |
+| Configuration Management   | Ansible                                                   |
+| Infrastructure as Code     | Terraform fundamentals and AWS EC2 configuration practice |
+| Monitoring & Observability | Prometheus, Grafana, Alertmanager, Nagios                 |
+| Linux & Web Infrastructure | Linux, Ubuntu, NGINX, Apache                              |
 
 **Practical experience includes:**
+
 - Building and executing automated GitHub Actions workflows.
 - Building and publishing Docker images.
 - Deploying a containerized application to AWS EC2 through GitHub Actions, OIDC, IAM, and SSM.
@@ -138,17 +145,17 @@ Experience developing AI-enabled applications using:
 
 ## Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Languages | JavaScript, Python, SQL |
-| Frontend | React, Vite, Tailwind CSS, React Router |
-| Backend | Node.js, Express, Flask, REST APIs |
-| Databases | MongoDB, MongoDB Atlas, MySQL |
-| DevOps | Docker, Docker Compose, Kubernetes, Helm, Jenkins, GitHub Actions, Ansible |
-| Cloud | AWS, Google Cloud Platform |
-| Infrastructure | Terraform fundamentals, Linux, NGINX, Apache |
-| Monitoring | Prometheus, Grafana, Alertmanager, Nagios |
-| AI / GenAI | Gemini API, LangChain, RAG, Embeddings, Vector Search |
+| Category       | Technologies                                                               |
+| -------------- | -------------------------------------------------------------------------- |
+| Languages      | JavaScript, Python, SQL                                                    |
+| Frontend       | React, Vite, Tailwind CSS, React Router                                    |
+| Backend        | Node.js, Express, Flask, REST APIs                                         |
+| Databases      | MongoDB, MongoDB Atlas, MySQL                                              |
+| DevOps         | Docker, Docker Compose, Kubernetes, Helm, Jenkins, GitHub Actions, Ansible |
+| Cloud          | AWS, Google Cloud Platform                                                 |
+| Infrastructure | Terraform fundamentals, Linux, NGINX, Apache                               |
+| Monitoring     | Prometheus, Grafana, Alertmanager, Nagios                                  |
+| AI / GenAI     | Gemini API, LangChain, RAG, Embeddings, Vector Search                      |
 
 ## Experience
 
@@ -197,7 +204,7 @@ June 2026 – September 2026
 
 **A Real-Time API-Driven Emergency Vehicle Navigation System Using Flask and Mapping APIs**
 
-Published in the *International Journal of Advanced Research in Science, Communication and Technology (IJARSCT)*.
+Published in the _International Journal of Advanced Research in Science, Communication and Technology (IJARSCT)_.
 
 - Volume: 6
 - Issue: 8
@@ -239,4 +246,4 @@ npm run build
 
 ---
 
-*Building, learning, automating, and improving — one project at a time.*
+_Building, learning, automating, and improving — one project at a time._
