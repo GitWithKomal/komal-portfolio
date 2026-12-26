@@ -1,7 +1,8 @@
+
 const skillGroups = [
   {
     number: "01",
-    title: "Cloud & Infrastructure",
+    title: "Cloud, Linux & Infrastructure",
     skills: [
       "AWS",
       "Amazon EC2",
@@ -12,9 +13,11 @@ const skillGroups = [
       "Amazon ECS Fargate",
       "AWS Systems Manager (SSM)",
       "Amazon CloudWatch",
+      "Linux",
+      "Bash",
+      "Networking Fundamentals",
       "Terraform",
       "GCP",
-      "Linux",
       "Git",
     ],
   },
@@ -22,25 +25,25 @@ const skillGroups = [
     number: "02",
     title: "CI/CD, Containers & Observability",
     skills: [
+      "Jenkins",
+      "GitHub Actions",
+      "GitHub OIDC",
       "Docker",
       "Docker Compose",
       "Kubernetes",
       "Kind",
       "Helm",
       "Argo CD",
-      "Jenkins",
-      "GitHub Actions",
-      "GitHub OIDC",
       "GitHub Container Registry (GHCR)",
       "Ansible",
       "NGINX",
-      "Trivy",
-      "SonarQube Cloud",
       "Prometheus",
       "Grafana",
       "Alertmanager",
       "Blackbox Exporter",
-      "Nagios",
+      "Trivy",
+      "SonarQube Cloud",
+      "Nagios (Training Exposure)",
     ],
   },
   {
@@ -65,7 +68,13 @@ const skillGroups = [
   {
     number: "04",
     title: "AI / GenAI",
-    skills: ["Gemini API", "LangChain", "RAG", "Embeddings", "Vector Search"],
+    skills: [
+      "Gemini API",
+      "LangChain",
+      "RAG",
+      "Embeddings",
+      "Vector Search",
+    ],
   },
 ];
 
@@ -75,7 +84,9 @@ function About() {
       <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
           <div>
-            <p className="font-mono text-sm text-[var(--accent-soft)]">ABOUT</p>
+            <p className="font-mono text-sm text-[var(--accent-soft)]">
+              ABOUT
+            </p>
 
             <h2 className="mt-4 max-w-md text-3xl font-semibold tracking-tight sm:text-4xl">
               About me.
@@ -84,7 +95,7 @@ function About() {
             <div className="mt-10 overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--surface)]">
               <div className="flex items-center justify-between border-b border-[var(--border)] px-5 py-4">
                 <span className="font-mono text-xs text-[var(--text-secondary)]">
-                  ENGINEERING LOOP
+                  ENGINEERING WORKFLOW
                 </span>
 
                 <span className="h-2 w-2 rounded-full bg-[var(--accent)]" />
@@ -96,7 +107,6 @@ function About() {
                     <span className="font-mono text-xs text-[var(--accent-soft)]">
                       01
                     </span>
-
                     <span className="text-lg font-medium">Build</span>
                   </div>
 
@@ -106,7 +116,6 @@ function About() {
                     <span className="font-mono text-xs text-[var(--accent-soft)]">
                       02
                     </span>
-
                     <span className="text-lg font-medium">Automate</span>
                   </div>
 
@@ -116,7 +125,6 @@ function About() {
                     <span className="font-mono text-xs text-[var(--accent-soft)]">
                       03
                     </span>
-
                     <span className="text-lg font-medium">Deploy</span>
                   </div>
 
@@ -126,13 +134,12 @@ function About() {
                     <span className="font-mono text-xs text-[var(--accent-soft)]">
                       04
                     </span>
-
-                    <span className="text-lg font-medium">Improve</span>
+                    <span className="text-lg font-medium">Monitor</span>
                   </div>
                 </div>
 
                 <div className="mt-8 flex flex-wrap gap-2">
-                  {["FULL STACK", "DEVOPS", "AI / GENAI"].map((item) => (
+                  {["DEVOPS", "CLOUD", "SOFTWARE ENGINEERING"].map((item) => (
                     <span
                       key={item}
                       className="rounded-md border border-[var(--border)] bg-[var(--background)] px-2.5 py-1.5 font-mono text-[10px] tracking-wide text-[var(--text-secondary)]"
@@ -147,28 +154,36 @@ function About() {
 
           <div className="max-w-3xl">
             <p className="text-lg leading-8 text-[var(--text-primary)]">
-              I'm a software engineer focused on building full-stack
-              applications and understanding the systems required to deploy,
-              automate and operate them.
+              I'm an MCA graduate focused on DevOps Engineering,
+              Cloud Infrastructure, and Automation, with a background
+              in full-stack software development.
             </p>
 
             <p className="mt-6 text-base leading-7 text-[var(--text-secondary)]">
-              My work combines application development with hands-on experience
-              in DevOps practices including containerization, CI/CD, Linux,
-              infrastructure automation and cloud environments. I also build
-              AI-enabled applications using modern retrieval and language-model
-              technologies.
+              I work with AWS, Linux, Docker, Kubernetes, Terraform,
+              Jenkins, GitHub Actions, and Ansible to build and automate
+              infrastructure, containerized application deployments,
+              and CI/CD workflows.
             </p>
 
             <p className="mt-6 text-base leading-7 text-[var(--text-secondary)]">
-              Through projects, research and practical labs, I focus on
-              understanding how software moves from development to deployment
-              and how the different pieces work together as a system.
+              Through projects such as QuickServe, BuildOrbit, and
+              CloudShip, I've worked on cloud infrastructure provisioning,
+              deployment automation, container orchestration, and
+              monitoring using Prometheus and Grafana.
+            </p>
+
+            <p className="mt-6 text-base leading-7 text-[var(--text-secondary)]">
+              My software development background with React.js, Node.js,
+              Express.js, and MongoDB also helps me understand application
+              architecture, dependencies, and deployment requirements.
+              I also explore AI-enabled application development using
+              modern retrieval and language-model technologies.
             </p>
 
             <div className="mt-10 border-t border-[var(--border)] pt-7">
               <p className="font-mono text-xs uppercase tracking-wider text-[var(--accent-soft)]">
-                Core Skills
+                Technical Skills
               </p>
 
               <div className="mt-6 grid gap-4 sm:grid-cols-2">

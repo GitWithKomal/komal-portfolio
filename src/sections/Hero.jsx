@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 function Hero() {
   return (
@@ -6,11 +6,20 @@ function Hero() {
       id="top"
       className="relative overflow-hidden border-b border-[var(--border)]"
     >
-      <div className="mx-auto grid min-h-[calc(100vh-4rem)] max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
-        
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-0"
+        style={{
+          background: `
+      radial-gradient(ellipse 55% 65% at 18% 40%, rgba(37, 99, 235, 0.22), transparent 75%),
+      radial-gradient(ellipse 40% 45% at 45% 15%, rgba(59, 130, 246, 0.12), transparent 75%)
+    `,
+        }}
+      />
+      <div className="relative z-10 mx-auto grid min-h-[calc(100vh-4rem)] max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
         <div>
           <p className="mb-5 font-mono text-sm tracking-wide text-[var(--accent-soft)]">
-            SOFTWARE ENGINEER | DEVOPS
+            DEVOPS & CLOUD ENGINEERING
           </p>
 
           <h1 className="max-w-4xl text-5xl font-semibold leading-[1.05] tracking-[-0.04em] sm:text-6xl lg:text-7xl">
@@ -19,8 +28,10 @@ function Hero() {
           </h1>
 
           <p className="mt-7 max-w-2xl text-lg leading-8 text-[var(--text-secondary)] sm:text-xl">
-            I build full-stack applications and engineer the infrastructure,
-            automation, and deployment systems that run them.
+            I build and automate cloud infrastructure and application delivery
+            workflows using AWS, Linux, CI/CD, containers, and infrastructure as
+            code. My software development background helps me understand
+            applications from code through deployment.
           </p>
 
           <div className="mt-9 flex flex-wrap gap-4">
@@ -28,7 +39,7 @@ function Hero() {
               href="#projects"
               className="group inline-flex items-center gap-2 rounded-md bg-[var(--accent)] px-5 py-3 text-sm font-medium text-white transition-transform hover:-translate-y-0.5"
             >
-              View my work
+              Explore DevOps Projects
               <ArrowUpRight
                 size={17}
                 className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
@@ -66,18 +77,20 @@ function Hero() {
                 <p className="text-[var(--text-secondary)]">$ focus</p>
 
                 <p className="text-[var(--accent-soft)]">
-                  Cloud-Native Engineering
+                  AWS & Cloud Infrastructure
                 </p>
-                <p className="text-[var(--accent-soft)]">DevOps & Automation</p>
                 <p className="text-[var(--accent-soft)]">
-                  Software Engineering
+                  CI/CD & DevOps Automation
+                </p>
+                <p className="text-[var(--accent-soft)]">
+                  Containers & Observability
                 </p>
               </div>
 
               <div>
                 <p className="text-[var(--text-secondary)]">$ approach</p>
                 <p className="text-[var(--text-primary)]">
-                  Build → Automate → Deploy → Improve
+                  Build → Automate → Deploy → Monitor
                 </p>
               </div>
 
